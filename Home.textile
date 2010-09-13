@@ -10,3 +10,4 @@ This is also an opportunity to play with the django python framework, which seem
 Some sections in this Wiki:
 * [[GenTech]]: Discussions on the gentech data model
 * [[Django]]: Discussions on django
+* [[jQuery]]: Discussions about jQuery
