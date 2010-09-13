@@ -8,5 +8,5 @@ Unfortunately, this model leaves a lot of guesses to the developer, and I'll try
 This is also an opportunity to play with the django python framework, which seems to make it really easy to write web servers. There seems to be few web-based genealogical software made for individual use (as opposed to sites like geni.com which are meant more for collaboration). After doing standard GUI development for the last 10 years or so, I really think the future belongs to the web now. Portability is becoming easier with frameworks like jQuery which allow fairly interactive applications on the web.
 
 Some sections in this Wiki:
-  - [[GenTech]]: Discussions on the gentech data model
-  - [[Django]]: Discussions on django
+* [[GenTech]]: Discussions on the gentech data model
+* [[Django]]: Discussions on django
