@@ -1,1 +1,8 @@
 Welcome to the geneapro wiki!
+
+In this software, I  am experimenting with the "GenTech data model":https://www.ngsgenealogy.org/ngsgentech/projects/Gdm/Gdm.cfm.
+The idea behind this model is that all genealogical assertions about a person or a place come from either a source or a previous insertion, and we want complete traceability from source to assertions.
+
+Unfortunately, this model leaves a lot of guesses to the developer, and I'll try to document the decisions I am taking. Maybe others that have also played with this model will want to discuss some of my decisions, which I'll be happy to do!
+
+This is also an opportunity to play with the django python framework, which seems to make it really easy to write web servers. There seems to be few web-based genealogical software made for individual use (as opposed to sites like geni.com which are meant more for collaboration). After doing standard GUI development for the last 10 years or so, I really think the future belongs to the web now. Portability is becoming easier with frameworks like jQuery which allow fairly interactive applications on the web.
