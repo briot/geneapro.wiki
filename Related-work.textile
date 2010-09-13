@@ -5,3 +5,7 @@ None of web are too far advanced, and not all of them have published sources unf
 I personally like Gramps on the desktop, but I find the data entry tedious with too many popup windows all the time. This is one of the things I would like to modify
 
 * "Genealogy in Web 2.0":http://itsabodybuildingblog.com/2008/05/16/genealogy-in-the-time-of-web-2-0
+* "Beyond":http://www.beyondproject.org
+   Apparently investigating collaborative technology. Their blog has a lot of pointers to other interesting ideas around the net
+* "Timeline":http://simile.mit.edu/timeline/
+   An AJAX widget for displaying timelines dynamically.
