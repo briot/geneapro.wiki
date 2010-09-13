@@ -1,4 +1,3 @@
 Some discussion about the django framework for creating web applications
 
 * [[Custom queries]]: how to write custom queries in django
-* [[Automatic fields]]: Automatically adding fields to your model
