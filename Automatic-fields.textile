@@ -4,6 +4,7 @@ However, it is in general recommended to store dates exactly as they are found i
 It would be tedious to add the two fields every time, so instead I created a new field type. This automatically adds a second field to the table, and whenever the data is stored into the database the second field is also updated.
 
 <pre>
+<code>
 class PartialDateField (models.CharField):
     __metaclass__ = models.SubfieldBase
 
@@ -24,4 +25,5 @@ class PartialDateField (models.CharField):
            sort = date.DateRange (val).sort_date ()
            setattr (model_instance, self._sortfield, sort)
         return val
+</code>
 </pre>
