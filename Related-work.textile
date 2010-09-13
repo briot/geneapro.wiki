@@ -11,3 +11,5 @@ I personally like Gramps on the desktop, but I find the data entry tedious with 
    An AJAX widget for displaying timelines dynamically.
 * "Family Search Labs":http://www.familysearchlabs.org/
    Various ideas for genealogical software, for instance an interactive family tree.
+* "FamilyWheel":http://bcdef.org/?page_id=19
+   Genealogical data viewer based on a fanchart (instead of a pedigree tree in general)
