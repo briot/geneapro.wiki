@@ -11,3 +11,4 @@ Some sections in this Wiki:
 * [[GenTech]]: Discussions on the gentech data model
 * [[Django]]: Discussions on django
 * [[jQuery]]: Discussions about jQuery
+* [[Python]]: Reusable python packages
