@@ -9,3 +9,5 @@ I personally like Gramps on the desktop, but I find the data entry tedious with 
    Apparently investigating collaborative technology. Their blog has a lot of pointers to other interesting ideas around the net
 * "Timeline":http://simile.mit.edu/timeline/
    An AJAX widget for displaying timelines dynamically.
+* "Family Search Labs":http://www.familysearchlabs.org/
+   Various ideas for genealogical software, for instance an interactive family tree.
