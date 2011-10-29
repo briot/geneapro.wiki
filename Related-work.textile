@@ -2,7 +2,7 @@ Other people have started developing genealogical software on the web.
 
 None of web are too far advanced, and not all of them have published sources unfortunately. Developing a full software is a huge undertaking, and most of us are mostly doing that to experiment with a few aspects, but we keep using other software to maintain our own data.
 
-I personally like Gramps on the desktop, but I find the data entry tedious with too many popup windows all the time. This is one of the things I would like to modify
+I personally like "Gramps":http://gramps-project.org/ on the desktop, but I find the data entry tedious with too many popup windows all the time. This is one of the things I would like to modify
 
 * "Genealogy in Web 2.0":http://itsabodybuildingblog.com/2008/05/16/genealogy-in-the-time-of-web-2-0
 * "Beyond":http://www.beyondproject.org
