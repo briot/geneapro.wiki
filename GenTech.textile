@@ -4,3 +4,8 @@ However, there are a number of things that I found under-described, and for whic
 I'll try to note my decisions here, in case someone wants to further discuss them.
 
 * [[Children]]: How to store parents and their relationship to children
+
+More Information on the GenTech model:
+
+* "BetterGedcom - GenTech Data Model]: 
+   http://bettergedcom.wikispaces.com/GenTech+Data+Model
