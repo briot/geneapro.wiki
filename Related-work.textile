@@ -13,5 +13,5 @@ I personally like Gramps on the desktop, but I find the data entry tedious with 
    Various ideas for genealogical software, for instance an interactive family tree.
 * "FamilyWheel":http://bcdef.org/?page_id=19
    Genealogical data viewer based on a fanchart (instead of a pedigree tree in general)
-*"GeneaPro":http://sourceforge.net/projects/geneapro/
+* "GeneaPro":http://sourceforge.net/projects/geneapro/
    Genealogy database program based on the GenTech Genealogical Data Model. Written in Java using the Eclipse Rich Client Platform (RCP), Hibernate persistance, and SQL/JDBC databases (HSQLDB, MySQL, PostgreSQL). 
