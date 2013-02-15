@@ -1,6 +1,6 @@
 The GenTech data model was meant to have one single place to store any given data (as opposed to Gedcom where a lot of things are still stored inside notes).
 
-The Gedcom's notion of family no longer exists (good riddance), since it can in fact be calculated from other relationships (marriages, children,...)
+The GEDCOM's notion of family no longer exists (good riddance), since it can in fact be calculated from other relationships (marriages, children,...)
 
 I can think of several ways to store the fact that Y is a child of X:
 
