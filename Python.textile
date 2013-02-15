@@ -1,4 +1,4 @@
-The code of geneapro includes several packages that could be reused in other project (although of course they tend to be related to genealogical software). As much as possible, they do not depend on django itself.
+The code of GeneaProve includes several packages that could be reused in other project (although of course they tend to be related to genealogical software). As much as possible, they do not depend on django itself.
 
 * geneapro/utils/date.py
 
