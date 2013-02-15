@@ -1,4 +1,4 @@
-Welcome to the GeneaProve wiki, the genealogy on django software!
+Welcome to the GeneaProve wiki, Genealogical software based on the GenTech data model.
 
 In this software, I  am experimenting with the "GenTech data model":http://www.ngsgenealogy.org/cs/GenTech_Projects.
 The idea behind this model is that all genealogical assertions about a person or a place come from either a source or a previous insertion, and we want complete traceability from source to assertions.
