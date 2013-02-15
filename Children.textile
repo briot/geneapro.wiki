@@ -1,4 +1,4 @@
-The GenTech data model was meant to have one single place to store any given data (as opposed to Gedcom where a lot of things are still stored inside notes).
+The GenTech data model was meant to have one single place to store any given data (as opposed to GEDCOM where a lot of things are still stored inside notes).
 
 The GEDCOM's notion of family no longer exists (good riddance), since it can in fact be calculated from other relationships (marriages, children,...)
 
@@ -12,4 +12,4 @@ I can think of several ways to store the fact that Y is a child of X:
 * Create an event to represent the birth of Y
   Mark Y as having the "principal" role for this event, and "X" as having the role "father".
   The advantage here is that the event also stores the location and date of the birth without having to duplicate that info elsewhere.
-   This is approach I have chosen in GeneaPro.
+   This is approach I have chosen in GeneaProve.
