@@ -1,4 +1,4 @@
-Welcome to the geneapro wiki, the genealogy on django software!
+Welcome to the GeneaProve wiki, the genealogy on django software!
 
 In this software, I  am experimenting with the "GenTech data model":https://www.ngsgenealogy.org/ngsgentech/projects/Gdm/Gdm.cfm.
 The idea behind this model is that all genealogical assertions about a person or a place come from either a source or a previous insertion, and we want complete traceability from source to assertions.
