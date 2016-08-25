@@ -35,12 +35,23 @@ But this is coming soon!
 Check the README file, which contains the most up-to-date information on how
 to get started with Geneaprove. Here is an executive summary:
 
-Change `settings.py` if appropriate to reflect the database engine and name you
-wish to use.
+* [Download](http://python.org/download/) and install the python installer
+  for your machine (usually not needed on Linux).
 
-Run `geneaprove.py`, which creates an empty database and starts the server.
-You can import your existing GEDCOM data directly by connecting to
-[that server](http://127.0.0.1:8000) with a web browser.
+* [Download](http://sqlite.org/download.html) and install the precompiled
+  sqlite for your machine (usually not needed on Windows).
+
+* [Download](http://www.djangoproject.com/download/) and
+  install the latest official release of Django. You will need 7-zip
+  or Winzip to unpack the archive, and then you will need to run the
+  python command listed on the download page
+
+* Change `settings.py` if appropriate to reflect the database engine and name you
+  wish to use.
+
+* Run `geneaprove.py`, which creates an empty database and starts the server.
+  You can import your existing GEDCOM data directly by connecting to
+  [that server](http://127.0.0.1:8000) with a web browser.
 
 ##License
 

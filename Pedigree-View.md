@@ -35,7 +35,7 @@ schemes:
 
     One is based on rules provided by the user, where the styling
     used for each person (background, text color, font,...) can be
-    configured by creating [Highlighting](/highlighting) rules.
+    configured by creating [[Highlighting Rules]].
 
     [[screenshots/pedigree4.png]]
 
