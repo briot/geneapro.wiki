@@ -9,4 +9,4 @@ Geneaprove
 - [[GEDCOM]]
 
 ### Reports
-- [Pedigree](PedigreeView)
+- [Pedigree](Pedigree-View)
